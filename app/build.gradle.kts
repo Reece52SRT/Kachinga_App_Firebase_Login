@@ -3,14 +3,16 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     id("com.google.devtools.ksp")
+    id("com.google.gms.google-services")
+    kotlin("plugin.serialization")
 }
 
 android {
-    namespace = "com.example.prog7313_poe_kachinga"
+    namespace = "com.example.kachingaapp_prog7313poe"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.prog7313_poe_kachinga"
+        applicationId = "com.example.kachingaapp_prog7313poe"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
@@ -34,6 +36,9 @@ android {
     }
     kotlinOptions {
         jvmTarget = "11"
+    }
+    ksp {
+        arg("room.schemaLocation", "$projectDir/schemas")
     }
     buildFeatures {
         compose = true
@@ -70,4 +75,6 @@ dependencies {
     ksp("androidx.room:room-compiler:2.7.1")
     implementation("androidx.datastore:datastore-preferences:1.1.4")
     implementation("io.coil-kt:coil-compose:2.5.0")
+    implementation(platform("com.google.firebase:firebase-bom:33.9.0"))
+    implementation("com.google.firebase:firebase-auth")
 }

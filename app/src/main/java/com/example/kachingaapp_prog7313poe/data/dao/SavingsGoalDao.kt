@@ -18,11 +18,11 @@ interface SavingsGoalDao {
     suspend fun updateGoal(goal: SavingsGoal)
 
     @Query("SELECT * FROM savings_goals WHERE userId = :userId ORDER BY createdAt DESC")
-    fun getAllGoals(userId: Int): Flow<List<SavingsGoal>>
+    fun getAllGoals(userId: String): Flow<List<SavingsGoal>>
 
     @Query("UPDATE savings_goals SET savedAmount = savedAmount + :amount WHERE id = :goalId AND userId = :userId")
-    suspend fun addDeposit(goalId: Int, userId: Int, amount: Double)
+    suspend fun addDeposit(goalId: Int, userId: String, amount: Double)
 
     @Query("SELECT * FROM savings_goals WHERE id = :id AND userId = :userId")
-    fun getGoalById(id: Int, userId: Int): Flow<SavingsGoal?>
+    fun getGoalById(id: Int, userId: String): Flow<SavingsGoal?>
 }

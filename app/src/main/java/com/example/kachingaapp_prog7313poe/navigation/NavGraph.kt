@@ -1,4 +1,4 @@
-package com.example.prog7313_poe_kachinga.navigation
+package com.example.kachingaapp_prog7313poe.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -9,8 +9,8 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
-import com.example.prog7313_poe_kachinga.*
-import com.example.prog7313_poe_kachinga.viewmodel.*
+import com.example.kachingaapp_prog7313poe.*
+import com.example.kachingaapp_prog7313poe.viewmodel.*
 
 @Composable
 fun NavGraph(navController: NavHostController) {

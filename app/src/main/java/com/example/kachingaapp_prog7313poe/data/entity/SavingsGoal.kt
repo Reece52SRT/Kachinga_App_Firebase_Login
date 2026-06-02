@@ -7,7 +7,7 @@ import androidx.room.PrimaryKey
 data class SavingsGoal(
     @PrimaryKey(autoGenerate = true)
     val id: Int = 0,
-    val userId: Int = 0,
+    val userId: String,
     val name: String,
     val icon: String,
     val targetAmount: Double,

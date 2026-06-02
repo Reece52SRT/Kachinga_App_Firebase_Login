@@ -1,4 +1,4 @@
-package com.example.prog7313_poe_kachinga.ui.theme
+package com.example.kachingaapp_prog7313poe.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

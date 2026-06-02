@@ -1,4 +1,4 @@
-package com.example.prog7313_poe_kachinga.navigation
+package com.example.kachingaapp_prog7313poe.navigation
 
 object NavRoutes {
     const val SPLASH = "splash"

@@ -1,4 +1,4 @@
-package com.example.prog7313_poe_kachinga.util
+package com.example.kachingaapp_prog7313poe.util
 
 import android.content.Context
 import android.net.Uri
